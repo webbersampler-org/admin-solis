@@ -1,0 +1,6 @@
+{
+  "name": "SOLIS EXPEDITIONS - Admin Portal",
+  "description": "Authorized travel and expedition operations console for SOLIS Expeditions. Features real-time Supabase booking pipeline, passenger manifest management, and luxury itinerary inventory.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
